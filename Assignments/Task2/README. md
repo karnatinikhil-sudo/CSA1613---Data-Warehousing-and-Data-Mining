@@ -1,0 +1,29 @@
+FreshCart Data Warehouse Project
+
+Background
+
+FreshCart records orders, payments, deliveries and stock movements in its operational system. This system supports daily trading, but it is not designed to analyse performance over long periods. Managers need reliable historical information to decide which products to promote, where to expand and how to improve service.
+
+Objectives
+
+The project aims to identify FreshCart's key business questions, explain the limitations of analysing them on the operational database and propose a warehouse that brings data from different sources into one consistent view.
+
+Business Value
+
+The warehouse would help category managers compare sales and margins, marketing teams assess promotions and customer retention, supply teams investigate stock shortages and supplier performance, and delivery managers identify recurring delays. Senior managers could use the same information to plan investment and expansion.
+
+Proposed Solution
+
+Data from operational and supporting systems is first placed in a staging area, where it is checked and prepared. The ETL process cleans and integrates it before loading it into an enterprise data warehouse. Three dependent data marts then serve sales and marketing, supply and inventory, and delivery operations. An OLAP server and reporting tools allow users to explore the results, while a metadata repository records data definitions, sources and transformation rules.
+
+Data Quality and Security
+
+Loaded data should be reconciled with source totals, and missing, duplicate or invalid records should be investigated. Access should depend on job role, with personal customer information restricted or masked where it is not required.
+
+Implementation Approach
+
+Development should take place in stages, beginning with sales analysis and then adding inventory and delivery data. Shared definitions should be agreed at the outset so that each stage remains consistent with the others.
+
+Expected Outcome
+
+The proposed design would give managers a dependable basis for decisions while keeping heavy analytical work away from customer transactions. Its success will depend on accurate source data, clear ownership of business definitions and regular review of users' needs.
