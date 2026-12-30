@@ -1,0 +1,43 @@
+TASK 7: DEVELOP AN OLAP APPLICATION
+
+Name: K. Nikhil
+Register No: 192525307
+Course: CSA1613 - Data Warehousing and Data Mining
+Slot: B
+
+Aim
+To build an application that performs OLAP operations on the FreshCart warehouse.
+
+Tools
+Python, SQLite and a web browser. Playwright is needed only for automatic screenshots.
+
+Data
+Synthetic data was generated with random seed 42 at 1,000, 10,000, 100,000 and 1,000,000 fact rows. It covers 500 products, 12 categories, 4 departments, 20 stores, 7 cities, 4 states and 2,000 customers.
+
+Model
+Fact table: fact_sales, one row per order line
+Dimensions: Date, Product, Store, Customer and Promotion
+Measures: quantity, net sales and gross margin
+
+Operations
+Roll-up: moves to a higher level
+Drill-down: moves to a lower level
+Slice: filters on one value
+Dice: filters on two or more levels
+Pivot: arranges data into rows and columns
+
+How to Run
+python generate.py 1000
+python generate.py 10000
+python generate.py 100000
+python generate.py 1000000
+python reconcile.py
+python app.py
+Open http://localhost:8000 in a browser.
+
+Result
+All 24 reconciliation checks matched.
+
+Files
+Task7_OLAP_Application.pdf
+Task7_Task8_code.zip
